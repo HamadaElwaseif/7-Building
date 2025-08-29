@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+    <nav class="nav1">
+        <ul>
+            <li><img class="logo" src="images/logo.png" alt=""></li>
+            <li><a href="#">home</a></li>
+            <li><a href="#">works</a></li>
+            <li><a href="#">team</a></li>
+            <li><a href="#">products</a></li>
+            <li><a href="#">contact</a></li>
+        </ul>
+    </nav><!-- end of start navbar -->
+    <div class="heading">
+        <h1>we are advertising firm in over the world</h1>
+        <h2>we show the features of the brand</h2>
+        <a href="#">SEE OUR WORKS</a>
+    </div>
+    <section class="section1">
+        <h1>our works</h1>
+        <h3>there are now a set available here in three</h3>
+        <h4>colours and in a banner sizes.</h4>
+        <div class="div1">
+            <img src="images/3.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img1-section1 -->
+        <div class="div2">
+            <img src="images/4.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img2-section1 -->
+        <div class="div3">
+            <img src="images/5.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img3-section1 -->
+        <div class="div4">
+            <img src="images/6.webp" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img4-section1 -->
+        <div class="div5">
+            <img src="images/7.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img5-section1 -->
+        <div class="div6">
+            <img src="images/8.jpeg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img6-section1 -->
+        <div class="div7">
+            <img src="images/9.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img7-section1 -->
+        <div class="div8">
+            <img src="images/10.webp" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img8-section1 -->
+    </section><!-- end of section1 -->
+    <br>
+    <section class="section2">
+        <h1>our works</h1>
+        <h3>there are now a set available here in three</h3>
+        <h4>colours and in a banner sizes.</h4>
+        <div class="div9">
+            <img src="images/screen_2x.webp" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img1-section2 -->
+        <div class="div10">
+            <img src="images/og-hhK6x2WOb7.jpeg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img2-section2 -->
+        <div class="div11">
+            <img src="images/1d4732450afd6fd215e6f89b59e8948b.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img3-section2 -->
+        <div class="div12">
+            <img src="images/cat29-51.jpg" alt="anglicising" width="300" height="300">
+            <a href="#">anglicising edit</a>
+            <p>commercial</p>
+        </div><!-- end of img4-section2 -->
+    </section><!-- end of section2 -->
+    <section class="frame">
+        <div class="contact">
+            <h1>contact us</h1>
+            <h3>there are now a set available here in three</h3>
+            <h4>colours and in a banner sizes.</h4>
+            <div class="div9">
+            </div>
+            <form class="form" action="">
+                <p>contact form</p>
+                <label for="">name</label>
+                <input type="text" id="name" name="name" placeholder="Enter Name">
+                <label for="">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter Email">
+                <label for="">Message</label>
+                <textarea name="message" id="" cols="50" rows="8" placeholder="enter message"></textarea>
+                <input id="sub" type="submit" name="send" id="send" value="send message">
+            </form><!-- end of form -->
+            <img class="map" src="images/map.jpg" alt="map" width="400" height="250">
+    </section><!-- end of contact section -->
+    <nav class="nav2">
+        <ul>
+            <li><a href="#">home</a></li>
+            <li><a href="#">works</a></li>
+            <li><a href="#">team</a></li>
+            <li><a href="#">contact</a></li>
+        </ul>
+    </nav><!-- end of end navbar -->
+
+    <script src="script.js">
+
+        document.querySelector(".form").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+
+            if (name === "" || email === "") {
+                alert("Please Inter The Name And E-mail");
+            } else {
+                alert("Thank You User " + name + "،The Message Is Succefly!");
+                this.reset();
+            }
+        });
+
+        const images = document.querySelectorAll(".section1 img, .section2 img");
+
+        images.forEach(img => {
+            img.addEventListener("mouseenter", function () {
+                this.style.transform = "scale(1.05)";
+                this.style.transition = "0.3s";
+                this.style.boxShadow = "0 0 10px rgba(0,0,0,0.5)";
+            });
+
+            img.addEventListener("mouseleave", function () {
+                this.style.transform = "scale(1)";
+                this.style.boxShadow = "none";
+            });
+        });
+
+    </script>
+</body>
+
+</html>
